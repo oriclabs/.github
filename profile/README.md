@@ -32,6 +32,9 @@ small, inspectable foundations that can grow into useful research systems.
 | [BioLang](https://github.com/oriclabs/biolang) | An experimental, pipe-first language and toolkit for biological computing and bioinformatics. | MIT |
 | [BioLang Workflows](https://github.com/oriclabs/biolang-workflows) | Practical courses, notebooks, reproducible workflows, benchmarks, and independent validation. | MIT |
 | [BioLang Website](https://github.com/oriclabs/biolang-website) | Documentation and browser-based learning tools published at [lang.bio](https://lang.bio). | MIT |
+| [BioGist](https://github.com/oriclabs/biogist) | Finds genes, variants, accessions, and datasets in papers and pasted scientific text, with citations and exports. | MIT |
+| [BioKhoj](https://github.com/oriclabs/biokhoj) | A personal research radar that monitors PubMed and related sources and organises what it finds. | MIT |
+| [BioPeek](https://github.com/oriclabs/biopeek) | A private, local-first viewer for common bioinformatics file formats, with optional WebAssembly analysis. | MIT |
 | [Ibid](https://github.com/oriclabs/ibid) | A privacy-first citation manager with a Rust/WASM engine and no telemetry. | MIT |
 | [SCTransform RS](https://github.com/oriclabs/sctransform-rs) | A standalone Rust implementation and process provider for SCTransform compatibility. | GPL-3.0 |
 | [Seurat Compatibility Provider](https://github.com/oriclabs/seurat-compat-provider) | A process-isolated provider for strict Seurat numerical compatibility in BioLang workflows. | GPL-3.0 |
@@ -42,14 +45,19 @@ language repository so results can be examined and reproduced.
 
 ## Browser and research tools
 
-- [**BioPeek**](https://lang.bio/viewer.html) — inspect common biological data
-  formats locally in the browser.
-- [**BioGist**](https://lang.bio/biogist.html) — extract useful summaries from
-  biological research documents.
-- [**BioKhoj**](https://lang.bio/biokhoj/) — search and discover biological
-  datasets and research resources.
+- [**BioPeek**](https://lang.bio/viewer.html) — open FASTA, FASTQ, VCF, BED,
+  GFF/GTF, SAM, CSV, and TSV files locally in the browser, with nothing
+  uploaded. ([repository](https://github.com/oriclabs/biopeek))
+- [**BioGist**](https://lang.bio/biogist.html) — find genes, variants,
+  accessions, and datasets in papers or pasted scientific text, with entity
+  details, citations, and exports.
+  ([repository](https://github.com/oriclabs/biogist))
+- [**BioKhoj**](https://lang.bio/biokhoj/) — watch PubMed and related sources
+  for genes, drugs, variants, pathways, authors, journals, and topics, kept as
+  a watchlist, reading list, trends, and digest.
+  ([repository](https://github.com/oriclabs/biokhoj))
 - [**Ibid**](https://ibid.tools) — collect and format citations privately, with
-  browser-side Rust/WebAssembly processing and no telemetry.
+  browser-side Rust/WebAssembly processing and no telemetry. ([repository](https://github.com/oriclabs/ibid))
 
 ## Start here
 
