@@ -5,7 +5,7 @@
 <h1 align="center">ORIC Labs</h1>
 
 <p align="center">
-  <strong>Open Research &amp; Inference Center</strong>
+  <strong>Open Research &amp; Informatics Center</strong>
 </p>
 
 <p align="center">
