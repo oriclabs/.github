@@ -34,7 +34,7 @@ small, inspectable foundations that can grow into useful research systems.
 | [BioLang](https://github.com/oriclabs/biolang) | An experimental, pipe-first language and toolkit for biological computing and bioinformatics. | MIT |
 | [BioLang Workflows](https://github.com/oriclabs/biolang-workflows) | Practical courses, notebooks, reproducible workflows, benchmarks, and independent validation. | MIT |
 | [BioLang Website](https://github.com/oriclabs/biolang-website) | Documentation and browser-based learning tools published at [lang.bio](https://lang.bio). | MIT |
-| [BioLang Studio](https://github.com/oriclabs/biolang-studio) | A browser and desktop notebook workspace for versioned lessons, verified data, and reproducible analysis, published at [studio.lang.bio](https://studio.lang.bio). | MIT |
+| [BioLang Studio](https://github.com/oriclabs/biolang-learn) | A browser and desktop notebook workspace for versioned lessons, verified data, and reproducible analysis, published at [studio.lang.bio](https://studio.lang.bio). | MIT |
 | [BioLang Registry](https://github.com/oriclabs/biolang-registry) | Static, versioned discovery metadata for lessons, datasets, packages, workflows, tools, and providers. | MIT |
 | [BioLang Lessons](https://github.com/oriclabs/biolang-lessons) | Independently authored, executable teaching material installed by Studio on demand. | MIT |
 | [BioGist](https://github.com/oriclabs/biogist) | Finds genes, variants, accessions, and datasets in papers and pasted scientific text, with citations and exports. | MIT |
@@ -53,7 +53,7 @@ language repository so results can be examined and reproduced.
 - [**BioLang Studio**](https://studio.lang.bio) — install versioned lessons,
   prepare checksum-verified data, edit and run multiple notebooks, and export
   reproducible workspaces or readable reports.
-  ([repository](https://github.com/oriclabs/biolang-studio))
+  ([repository](https://github.com/oriclabs/biolang-learn))
 - [**BioPeek**](https://lang.bio/viewer.html) — open FASTA, FASTQ, VCF, BED,
   GFF/GTF, SAM, CSV, and TSV files locally in the browser, with nothing
   uploaded. ([repository](https://github.com/oriclabs/biopeek))
