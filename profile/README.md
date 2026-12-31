@@ -5,7 +5,7 @@
 <h1 align="center">ORIC Labs</h1>
 
 <p align="center">
-  <strong>Open Research &amp; Informatics Collective</strong>
+  <strong>Open Research, Informatics and Computation</strong>
 </p>
 
 <p align="center">
